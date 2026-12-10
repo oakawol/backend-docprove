@@ -1,3 +1,7 @@
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:009688,100:7c3aed&height=220&section=header&text=DOCPROVE%20BACKEND&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=documents%20in.%20verdicts%20out.&descAlignY=60" alt="DocProve Backend" /><br/><b>The engine behind DocProve. FastAPI, Tesseract OCR, MRZ checks, tampering detection and face verification.</b><br/><br/><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></div>
+
+---
+
 # AI-Based Fake Identity & Document Screening System
 
 Prototype for SIH PS 26188. Every document is a fictional "TESTLAND" passport
